@@ -1,0 +1,1 @@
+**GameObjects** are the basic unit of the engine. They contain all the information related to an entity inside the game. They behaviours are defined using [Components](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Components).
