@@ -1,3 +1,7 @@
+# Making changes
+For each new set of features create a new branch, and operate there. Once all changes are implemented and tested, create a new pull request to the branch `develop`.
+
+# C++ Coding Style Guidelines
 ## Naming Style
 Functions and git branches are named using [PascalCase](https://techterms.com/definition/pascalcase). Example: 
 ```
