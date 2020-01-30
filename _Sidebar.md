@@ -18,4 +18,4 @@
 
 ***
 
-[C++ Coding Style Guidelines](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Cpp-Coding-Style-Guidelines)
+[Contributing Guidelines](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Contributing-Guidelines)
