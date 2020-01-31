@@ -14,8 +14,3 @@
     * [Material](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Material)
     * [Camera](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Camera)
     * [Light](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Light)
-
-
-***
-
-[Contributing Guidelines](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Contributing-Guidelines)
