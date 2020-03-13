@@ -15,3 +15,4 @@
     * [Camera](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Camera)
     * [Light](https://github.com/Unnamed-Company/LittleOrionEngine/wiki/Light)
 * [Resource Management](https://github.com/OnionGalaxy/LittleOrionEngine/wiki/Resource-Management)
+    * [3D Files](https://github.com/OnionGalaxy/LittleOrionEngine/wiki/3D-Exported-files)
