@@ -1,5 +1,3 @@
-# 3D MAX EXPORTED FILES
-
 Although the resource management must ready for almost any 3d max exported file, the recommenced format to use is **FBX**. The way this assets are imported are different from other resources.
 
 ### FBX Importation.
